@@ -1,0 +1,295 @@
+{
+  "source_provenance": "method-independent prepared inputs shared by sync and async",
+  "samples": {
+    "00": {
+      "trace_source_sha256": "41c9bbb12f88af5ae6884e4d1daf34c1f0bda91acd2f3b299d2984863b82aabe",
+      "region_source_sha256": "af6669cf5b3525960a07b88fd5360716d1362e1b42ff120f90ab63d286f864d5",
+      "trace_sha256": "e08773ca8588359068989c9db8e5b15fc5ff85f62c13d32234f1d72e1a5d25b3",
+      "regions_sha256": "e7ff1e3bf2ebf30aa61e4c095a85dfb78d9649c94f2fa1452fc2f537c2c764d2",
+      "qa_count": 152,
+      "region_count": 87,
+      "exported_trace_fields": [
+        "sample_index",
+        "sample_id",
+        "qa_index",
+        "question",
+        "answer",
+        "category",
+        "top_pair_ids"
+      ],
+      "exported_region_fields": [
+        "region_id",
+        "region_version",
+        "region_hash",
+        "conversation_id",
+        "session_id",
+        "region_index",
+        "pair_ids",
+        "timestamp_text",
+        "builder_name",
+        "builder_config"
+      ]
+    },
+    "01": {
+      "trace_source_sha256": "7039e273e14966526eb77413a1a701fcc1b0eb8360c8105d62674e294a3e879d",
+      "region_source_sha256": "242737efb433934c4836de47b2f594790bba7da3cd0ae8e1e827653cc34f2d5d",
+      "trace_sha256": "56fed58f947365ca5e6263ed61ca34f6470c0c2dc65d6a987f5c38cc569a2bb8",
+      "regions_sha256": "569295a95aa2a6005b74a21361efa6606a6755a2da11c4e9ab2bda1732d3d0ab",
+      "qa_count": 81,
+      "region_count": 72,
+      "exported_trace_fields": [
+        "sample_index",
+        "sample_id",
+        "qa_index",
+        "question",
+        "answer",
+        "category",
+        "top_pair_ids"
+      ],
+      "exported_region_fields": [
+        "region_id",
+        "region_version",
+        "region_hash",
+        "conversation_id",
+        "session_id",
+        "region_index",
+        "pair_ids",
+        "timestamp_text",
+        "builder_name",
+        "builder_config"
+      ]
+    },
+    "02": {
+      "trace_source_sha256": "ae79f9bfb536490dcc96f59e4263dcd55efaeb425444a68ffd5e02d1d9498997",
+      "region_source_sha256": "93fd6f073a99079b77e69dd8e16e5125d2703f71bc205c39e52a2193284cdb4b",
+      "trace_sha256": "e768d1e4ba8da47eef36b825eb138ecded4ff767ed26ffe17f31fec3538d096a",
+      "regions_sha256": "93a12e1a5d5016f5c4929b7062abad4ac5e5a5f1c4171a40b621dddd8357f855",
+      "qa_count": 152,
+      "region_count": 106,
+      "exported_trace_fields": [
+        "sample_index",
+        "sample_id",
+        "qa_index",
+        "question",
+        "answer",
+        "category",
+        "top_pair_ids"
+      ],
+      "exported_region_fields": [
+        "region_id",
+        "region_version",
+        "region_hash",
+        "conversation_id",
+        "session_id",
+        "region_index",
+        "pair_ids",
+        "timestamp_text",
+        "builder_name",
+        "builder_config"
+      ]
+    },
+    "03": {
+      "trace_source_sha256": "d5d6a3a09a304c9b73ec7d6b4c868320c2140369f497b37a309fc12ff3f82e4e",
+      "region_source_sha256": "ffe51a8894c2b7f0d1e96f087ca4a30df2ab17ad52c3020fefe190375c95e728",
+      "trace_sha256": "914ceb3a97029a603083f2b67e42ad435ad84cb1412a63beca6aebc30063e96b",
+      "regions_sha256": "ae148417118b3be4c5260be91da8ce73390775b81a06aeed2d65f50139fc66fb",
+      "qa_count": 199,
+      "region_count": 176,
+      "exported_trace_fields": [
+        "sample_index",
+        "sample_id",
+        "qa_index",
+        "question",
+        "answer",
+        "category",
+        "top_pair_ids"
+      ],
+      "exported_region_fields": [
+        "region_id",
+        "region_version",
+        "region_hash",
+        "conversation_id",
+        "session_id",
+        "region_index",
+        "pair_ids",
+        "timestamp_text",
+        "builder_name",
+        "builder_config"
+      ]
+    },
+    "04": {
+      "trace_source_sha256": "3c0b064d3f1d475d673d91fc8fb6eaf5ef5428b4c9418fc684c32fc9c4d3b54c",
+      "region_source_sha256": "afeb496ee141c4958d96a1a207740b2066c29733f664d1801dde52c8ae248d9a",
+      "trace_sha256": "c3cc18123221085a8092811e30150903e97de57e2e0548cdbd2c0e8fc827284d",
+      "regions_sha256": "ec5d470ad4f7dd3417ef093b10f484f9bc62ad120018e1436ef53f61e51b9cc0",
+      "qa_count": 178,
+      "region_count": 171,
+      "exported_trace_fields": [
+        "sample_index",
+        "sample_id",
+        "qa_index",
+        "question",
+        "answer",
+        "category",
+        "top_pair_ids"
+      ],
+      "exported_region_fields": [
+        "region_id",
+        "region_version",
+        "region_hash",
+        "conversation_id",
+        "session_id",
+        "region_index",
+        "pair_ids",
+        "timestamp_text",
+        "builder_name",
+        "builder_config"
+      ]
+    },
+    "05": {
+      "trace_source_sha256": "dc701384868da538d347a5a93b514b2063f3a4a73524b4bafd370f68dae20dfe",
+      "region_source_sha256": "686120b80a42d7a26d3b19e8a23b8c05fd4ca51fe80f47ef4257d5310df1ff4d",
+      "trace_sha256": "fcaaccabe6fc89ae99b904d4f73f0415b247c3f78bfb2e29128e5e30e516cc96",
+      "regions_sha256": "1ccbe74a9abd36807a0b9105cec5a28a4aeaeb787712563a8aa38d7078b1780a",
+      "qa_count": 123,
+      "region_count": 100,
+      "exported_trace_fields": [
+        "sample_index",
+        "sample_id",
+        "qa_index",
+        "question",
+        "answer",
+        "category",
+        "top_pair_ids"
+      ],
+      "exported_region_fields": [
+        "region_id",
+        "region_version",
+        "region_hash",
+        "conversation_id",
+        "session_id",
+        "region_index",
+        "pair_ids",
+        "timestamp_text",
+        "builder_name",
+        "builder_config"
+      ]
+    },
+    "06": {
+      "trace_source_sha256": "2c651bb5be3f2984ed24a87699b7ab19d7330445f5983db2a10725c596e23194",
+      "region_source_sha256": "d39e20c5bf87ac70fb798c16e6dac5ad4c789ac703b1e8a0a1b0bef14d50f4a0",
+      "trace_sha256": "39de4c4e7aefca191277ba6c852336cf06f4768fc84263952112eceefa6299f6",
+      "regions_sha256": "ffd75e516e8b24014d24f9e2f1b48a415359828f30a1078234b8f39f6db265f1",
+      "qa_count": 150,
+      "region_count": 164,
+      "exported_trace_fields": [
+        "sample_index",
+        "sample_id",
+        "qa_index",
+        "question",
+        "answer",
+        "category",
+        "top_pair_ids"
+      ],
+      "exported_region_fields": [
+        "region_id",
+        "region_version",
+        "region_hash",
+        "conversation_id",
+        "session_id",
+        "region_index",
+        "pair_ids",
+        "timestamp_text",
+        "builder_name",
+        "builder_config"
+      ]
+    },
+    "07": {
+      "trace_source_sha256": "966be5bac622dffebf1e6cee808d29cc95e42f1765c57e4cf0e93422dcf18342",
+      "region_source_sha256": "ed999f3c6ff0cd946042a824ee799e518cae07fe764f7d85359ab5f319046115",
+      "trace_sha256": "335484734cdf6183aa634561e40f143ab5a42cbbf8fcab733ebf3d0ccf85e3f7",
+      "regions_sha256": "16ca0e5fff413dc397ac8b7601bd66d523cc5fc8a91866045aaa672be28c09ff",
+      "qa_count": 191,
+      "region_count": 185,
+      "exported_trace_fields": [
+        "sample_index",
+        "sample_id",
+        "qa_index",
+        "question",
+        "answer",
+        "category",
+        "top_pair_ids"
+      ],
+      "exported_region_fields": [
+        "region_id",
+        "region_version",
+        "region_hash",
+        "conversation_id",
+        "session_id",
+        "region_index",
+        "pair_ids",
+        "timestamp_text",
+        "builder_name",
+        "builder_config"
+      ]
+    },
+    "08": {
+      "trace_source_sha256": "71721c8f39c223ad9aa039f5226ab4100c402345688b7122641b4721b29a2a5f",
+      "region_source_sha256": "6400a3d3c80e012c3fc09c309a6e3bcaaacb0202b3478f061a237c1ec14565ef",
+      "trace_sha256": "00e3df53fefb0f1b4b1a3f9ac8c0dfbbb80007ee65becb3c171adb075cce71e8",
+      "regions_sha256": "ba5b7e8a437ce564eb4a1f48878356d6bb7383f1599649d28ff7579355203eb5",
+      "qa_count": 156,
+      "region_count": 112,
+      "exported_trace_fields": [
+        "sample_index",
+        "sample_id",
+        "qa_index",
+        "question",
+        "answer",
+        "category",
+        "top_pair_ids"
+      ],
+      "exported_region_fields": [
+        "region_id",
+        "region_version",
+        "region_hash",
+        "conversation_id",
+        "session_id",
+        "region_index",
+        "pair_ids",
+        "timestamp_text",
+        "builder_name",
+        "builder_config"
+      ]
+    },
+    "09": {
+      "trace_source_sha256": "2f9c892108e2d7c6e21658eb8c4f4bfda33cf6b92b0f93aaa2c4736c33f369e2",
+      "region_source_sha256": "4dea1e558d7e226d4e5a14f6f0cade54b399066ef036beb22431cd0aa1797690",
+      "trace_sha256": "ddb188272ff910c699b8aead95f9343a7f8d793ec9284372abcc3db6075f826c",
+      "regions_sha256": "1e7fd6023e8d16140d2a0f16484f6ed3e4ab5dc0a8bddd48cd34eed69f0bc609",
+      "qa_count": 158,
+      "region_count": 116,
+      "exported_trace_fields": [
+        "sample_index",
+        "sample_id",
+        "qa_index",
+        "question",
+        "answer",
+        "category",
+        "top_pair_ids"
+      ],
+      "exported_region_fields": [
+        "region_id",
+        "region_version",
+        "region_hash",
+        "conversation_id",
+        "session_id",
+        "region_index",
+        "pair_ids",
+        "timestamp_text",
+        "builder_name",
+        "builder_config"
+      ]
+    }
+  }
+}

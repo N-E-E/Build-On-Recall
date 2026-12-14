@@ -1,0 +1,13 @@
+{
+  "method": "sync",
+  "raw_passage_activation_top_k": 8,
+  "compiled_account_top_k": 4,
+  "raw_passage_grounding_top_k": 2,
+  "region_min_tokens": 700,
+  "region_max_tokens": 1000,
+  "compiler_max_tokens": 320,
+  "answer_max_tokens": 512,
+  "new_view_visibility": "current_query_after_compile",
+  "compiler_query_visibility": false,
+  "compiled_view_cache_identity": "compiler version + target region hash"
+}

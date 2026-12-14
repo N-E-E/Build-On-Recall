@@ -1,0 +1,1 @@
+"""MemoryAgentBench DetectiveQA paper adapter."""

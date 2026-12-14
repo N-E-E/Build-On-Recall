@@ -1,0 +1,11 @@
+{
+  "method": "async",
+  "region_max_tokens": 256,
+  "raw_page_activation_top_k": 10,
+  "compiled_fact_top_k": 8,
+  "raw_page_grounding_top_k": 4,
+  "compiler_max_tokens": 3072,
+  "answer_max_tokens": 24,
+  "new_view_visibility": "future_queries_only",
+  "compiler_query_visibility": false
+}

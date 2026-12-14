@@ -1,0 +1,2018 @@
+{
+  "regions": [
+    {
+      "region_id": "conv-44:session_1:cheap_topic:r000",
+      "region_version": "66a151ff8b98fafa",
+      "region_hash": "66a151ff8b98fafa6780e1744d3f1564c3502ea23133d7a0484f200ee90656e8",
+      "conversation_id": "conv-44",
+      "session_id": "session_1",
+      "region_index": 0,
+      "pair_ids": [
+        "conv-44:session_1:pair000",
+        "conv-44:session_1:pair001",
+        "conv-44:session_1:pair002"
+      ],
+      "timestamp_text": "1:10 pm on 27 March, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_1:cheap_topic:r001",
+      "region_version": "917d67f872e3bb43",
+      "region_hash": "917d67f872e3bb438d14b6302c679f532143be7e1ba43fe3b29483349ab2ab95",
+      "conversation_id": "conv-44",
+      "session_id": "session_1",
+      "region_index": 1,
+      "pair_ids": [
+        "conv-44:session_1:pair003",
+        "conv-44:session_1:pair004",
+        "conv-44:session_1:pair005",
+        "conv-44:session_1:pair006",
+        "conv-44:session_1:pair007"
+      ],
+      "timestamp_text": "1:10 pm on 27 March, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_1:cheap_topic:r002",
+      "region_version": "3df398254a67b4bc",
+      "region_hash": "3df398254a67b4bc1b5fc4a0229ada521fed601f2155e11d9df383d83803d619",
+      "conversation_id": "conv-44",
+      "session_id": "session_1",
+      "region_index": 2,
+      "pair_ids": [
+        "conv-44:session_1:pair008",
+        "conv-44:session_1:pair009"
+      ],
+      "timestamp_text": "1:10 pm on 27 March, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_1:cheap_topic:r003",
+      "region_version": "cdecc5fd66ce9305",
+      "region_hash": "cdecc5fd66ce9305d5e004a0f3ef5f71b4bf2ba725532d2a54a5cb92f446c394",
+      "conversation_id": "conv-44",
+      "session_id": "session_1",
+      "region_index": 3,
+      "pair_ids": [
+        "conv-44:session_1:pair010",
+        "conv-44:session_1:pair011"
+      ],
+      "timestamp_text": "1:10 pm on 27 March, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_2:cheap_topic:r000",
+      "region_version": "6c2652594b11e406",
+      "region_hash": "6c2652594b11e4065020770b0f01a93ac668e5c4ba868e2891487c1ff44fd762",
+      "conversation_id": "conv-44",
+      "session_id": "session_2",
+      "region_index": 0,
+      "pair_ids": [
+        "conv-44:session_2:pair000",
+        "conv-44:session_2:pair001",
+        "conv-44:session_2:pair002",
+        "conv-44:session_2:pair003",
+        "conv-44:session_2:pair004"
+      ],
+      "timestamp_text": "2:42 pm on 2 April, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_2:cheap_topic:r001",
+      "region_version": "091cfecbc47d2ae9",
+      "region_hash": "091cfecbc47d2ae9db006117cf9f6d737761f7eb7d4f6bfa05cfee9648291fb4",
+      "conversation_id": "conv-44",
+      "session_id": "session_2",
+      "region_index": 1,
+      "pair_ids": [
+        "conv-44:session_2:pair005",
+        "conv-44:session_2:pair006"
+      ],
+      "timestamp_text": "2:42 pm on 2 April, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_2:cheap_topic:r002",
+      "region_version": "194488375a03362c",
+      "region_hash": "194488375a03362c926f5f9ec56d4aaea5244fd0db5a58ce08872986e44f1652",
+      "conversation_id": "conv-44",
+      "session_id": "session_2",
+      "region_index": 2,
+      "pair_ids": [
+        "conv-44:session_2:pair007",
+        "conv-44:session_2:pair008",
+        "conv-44:session_2:pair009",
+        "conv-44:session_2:pair010",
+        "conv-44:session_2:pair011"
+      ],
+      "timestamp_text": "2:42 pm on 2 April, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_3:cheap_topic:r000",
+      "region_version": "eca6289499e38b33",
+      "region_hash": "eca6289499e38b339b0f2956e05356f4528be2fbe6cba8d6ad3c22be1e39365b",
+      "conversation_id": "conv-44",
+      "session_id": "session_3",
+      "region_index": 0,
+      "pair_ids": [
+        "conv-44:session_3:pair000",
+        "conv-44:session_3:pair001",
+        "conv-44:session_3:pair002"
+      ],
+      "timestamp_text": "4:19 pm on 16 April, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_3:cheap_topic:r001",
+      "region_version": "15f636e2b7ac65df",
+      "region_hash": "15f636e2b7ac65df2a48fb8c3d08c01f74d3168d6942a7d626cb7e8fbc533d96",
+      "conversation_id": "conv-44",
+      "session_id": "session_3",
+      "region_index": 1,
+      "pair_ids": [
+        "conv-44:session_3:pair003",
+        "conv-44:session_3:pair004",
+        "conv-44:session_3:pair005"
+      ],
+      "timestamp_text": "4:19 pm on 16 April, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_3:cheap_topic:r002",
+      "region_version": "da83fb2fdadfa820",
+      "region_hash": "da83fb2fdadfa820e291f7815842a9ccb1441fd8f97332abc90457e8893f6ef6",
+      "conversation_id": "conv-44",
+      "session_id": "session_3",
+      "region_index": 2,
+      "pair_ids": [
+        "conv-44:session_3:pair006",
+        "conv-44:session_3:pair007",
+        "conv-44:session_3:pair008",
+        "conv-44:session_3:pair009"
+      ],
+      "timestamp_text": "4:19 pm on 16 April, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_3:cheap_topic:r003",
+      "region_version": "d0c8971dfa2217dd",
+      "region_hash": "d0c8971dfa2217dd3091c2084cf1854a95b603e44a80733efae1283a75638dae",
+      "conversation_id": "conv-44",
+      "session_id": "session_3",
+      "region_index": 3,
+      "pair_ids": [
+        "conv-44:session_3:pair010",
+        "conv-44:session_3:pair011"
+      ],
+      "timestamp_text": "4:19 pm on 16 April, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_3:cheap_topic:r004",
+      "region_version": "8206148df9fb3058",
+      "region_hash": "8206148df9fb3058fed76a6297658490fd177471a956517cc41eacc3ba866072",
+      "conversation_id": "conv-44",
+      "session_id": "session_3",
+      "region_index": 4,
+      "pair_ids": [
+        "conv-44:session_3:pair012",
+        "conv-44:session_3:pair013",
+        "conv-44:session_3:pair014"
+      ],
+      "timestamp_text": "4:19 pm on 16 April, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_3:cheap_topic:r005",
+      "region_version": "cae4b62e056b17fc",
+      "region_hash": "cae4b62e056b17fc8cdb9d22f45b34d348acf94a03bfa32ee47df6d67b061167",
+      "conversation_id": "conv-44",
+      "session_id": "session_3",
+      "region_index": 5,
+      "pair_ids": [
+        "conv-44:session_3:pair015"
+      ],
+      "timestamp_text": "4:19 pm on 16 April, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_4:cheap_topic:r000",
+      "region_version": "70ee28399f582ae0",
+      "region_hash": "70ee28399f582ae0cfcea7723f44ec0004bf4c2a9b793028268c112a45484f5d",
+      "conversation_id": "conv-44",
+      "session_id": "session_4",
+      "region_index": 0,
+      "pair_ids": [
+        "conv-44:session_4:pair000"
+      ],
+      "timestamp_text": "5:41 pm on 3 May, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_4:cheap_topic:r001",
+      "region_version": "0086a03e1093fefc",
+      "region_hash": "0086a03e1093fefc64f0c250b6870771bc839a1e96b805d4aa9b84c47a30bfa6",
+      "conversation_id": "conv-44",
+      "session_id": "session_4",
+      "region_index": 1,
+      "pair_ids": [
+        "conv-44:session_4:pair001"
+      ],
+      "timestamp_text": "5:41 pm on 3 May, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_4:cheap_topic:r003",
+      "region_version": "ef480605922cad4e",
+      "region_hash": "ef480605922cad4e8088399ec04a3a092f715b0a2f76f83f4355c36c56a60fc3",
+      "conversation_id": "conv-44",
+      "session_id": "session_4",
+      "region_index": 3,
+      "pair_ids": [
+        "conv-44:session_4:pair007",
+        "conv-44:session_4:pair008",
+        "conv-44:session_4:pair009",
+        "conv-44:session_4:pair010",
+        "conv-44:session_4:pair011",
+        "conv-44:session_4:pair012",
+        "conv-44:session_4:pair013"
+      ],
+      "timestamp_text": "5:41 pm on 3 May, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_5:cheap_topic:r002",
+      "region_version": "87bd0f70abc589c9",
+      "region_hash": "87bd0f70abc589c93f5fe565aa12e9797e021e1031c598e1edf8ec797c8add8b",
+      "conversation_id": "conv-44",
+      "session_id": "session_5",
+      "region_index": 2,
+      "pair_ids": [
+        "conv-44:session_5:pair002"
+      ],
+      "timestamp_text": "10:47 am on 6 May, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_5:cheap_topic:r003",
+      "region_version": "7d596baf00611fbe",
+      "region_hash": "7d596baf00611fbe55d3eb1870b918f31a1fe3e3616133dbfca92af7328abf07",
+      "conversation_id": "conv-44",
+      "session_id": "session_5",
+      "region_index": 3,
+      "pair_ids": [
+        "conv-44:session_5:pair003",
+        "conv-44:session_5:pair004",
+        "conv-44:session_5:pair005",
+        "conv-44:session_5:pair006",
+        "conv-44:session_5:pair007"
+      ],
+      "timestamp_text": "10:47 am on 6 May, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_5:cheap_topic:r004",
+      "region_version": "fed149677398f324",
+      "region_hash": "fed149677398f324b7a04a2c0087ef0b6e33c365a0ddef1c96ec4c073cd61f07",
+      "conversation_id": "conv-44",
+      "session_id": "session_5",
+      "region_index": 4,
+      "pair_ids": [
+        "conv-44:session_5:pair008",
+        "conv-44:session_5:pair009",
+        "conv-44:session_5:pair010"
+      ],
+      "timestamp_text": "10:47 am on 6 May, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_6:cheap_topic:r000",
+      "region_version": "ac766142eb2d1676",
+      "region_hash": "ac766142eb2d167691f5e71e1869298cdf8207246fc83537d5131c4e8048f697",
+      "conversation_id": "conv-44",
+      "session_id": "session_6",
+      "region_index": 0,
+      "pair_ids": [
+        "conv-44:session_6:pair000",
+        "conv-44:session_6:pair001"
+      ],
+      "timestamp_text": "2:03 pm on 11 May, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_6:cheap_topic:r001",
+      "region_version": "68662bfdcbff8944",
+      "region_hash": "68662bfdcbff89447ef02451a757cad60a776b1c5159049118fac2c5b5dbf862",
+      "conversation_id": "conv-44",
+      "session_id": "session_6",
+      "region_index": 1,
+      "pair_ids": [
+        "conv-44:session_6:pair002",
+        "conv-44:session_6:pair003",
+        "conv-44:session_6:pair004",
+        "conv-44:session_6:pair005"
+      ],
+      "timestamp_text": "2:03 pm on 11 May, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_6:cheap_topic:r002",
+      "region_version": "646a2599ba549d9c",
+      "region_hash": "646a2599ba549d9cdb607ca1b15acd3d8e46addc9a38ce8a63cf6f5270641620",
+      "conversation_id": "conv-44",
+      "session_id": "session_6",
+      "region_index": 2,
+      "pair_ids": [
+        "conv-44:session_6:pair006"
+      ],
+      "timestamp_text": "2:03 pm on 11 May, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_7:cheap_topic:r000",
+      "region_version": "5821b5354b215ed5",
+      "region_hash": "5821b5354b215ed52cd36d1930595642f4d03209f13c04572372eca7c5a51210",
+      "conversation_id": "conv-44",
+      "session_id": "session_7",
+      "region_index": 0,
+      "pair_ids": [
+        "conv-44:session_7:pair000",
+        "conv-44:session_7:pair001",
+        "conv-44:session_7:pair002",
+        "conv-44:session_7:pair003"
+      ],
+      "timestamp_text": "11:27 am on 2 June, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_7:cheap_topic:r001",
+      "region_version": "fcc209e849ca3eac",
+      "region_hash": "fcc209e849ca3eac2edad484b77df784d7c1d4fed063729020d1471286dbb863",
+      "conversation_id": "conv-44",
+      "session_id": "session_7",
+      "region_index": 1,
+      "pair_ids": [
+        "conv-44:session_7:pair004",
+        "conv-44:session_7:pair005"
+      ],
+      "timestamp_text": "11:27 am on 2 June, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_8:cheap_topic:r000",
+      "region_version": "7be487644a50f220",
+      "region_hash": "7be487644a50f22093fb5cdcc8661c857e4a140b8a2e2d3781d84392d466692b",
+      "conversation_id": "conv-44",
+      "session_id": "session_8",
+      "region_index": 0,
+      "pair_ids": [
+        "conv-44:session_8:pair000",
+        "conv-44:session_8:pair001",
+        "conv-44:session_8:pair002",
+        "conv-44:session_8:pair003",
+        "conv-44:session_8:pair004"
+      ],
+      "timestamp_text": "5:23 pm on 13 June, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_8:cheap_topic:r002",
+      "region_version": "c03ca6cddd56e170",
+      "region_hash": "c03ca6cddd56e170d420b2bcdcebd5693e8cfd73c95aae9e5f2bd07c6c3fef43",
+      "conversation_id": "conv-44",
+      "session_id": "session_8",
+      "region_index": 2,
+      "pair_ids": [
+        "conv-44:session_8:pair006",
+        "conv-44:session_8:pair007",
+        "conv-44:session_8:pair008",
+        "conv-44:session_8:pair009"
+      ],
+      "timestamp_text": "5:23 pm on 13 June, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_8:cheap_topic:r003",
+      "region_version": "969f342de2e4788c",
+      "region_hash": "969f342de2e4788c46669103c24efeab2d646cbecc564048d7803f8bd654c4a1",
+      "conversation_id": "conv-44",
+      "session_id": "session_8",
+      "region_index": 3,
+      "pair_ids": [
+        "conv-44:session_8:pair010",
+        "conv-44:session_8:pair011",
+        "conv-44:session_8:pair012",
+        "conv-44:session_8:pair013"
+      ],
+      "timestamp_text": "5:23 pm on 13 June, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_9:cheap_topic:r000",
+      "region_version": "7daf3f749258c9be",
+      "region_hash": "7daf3f749258c9be25d7bb9b72292953687af166cc45233c0b35a4ff093d53d5",
+      "conversation_id": "conv-44",
+      "session_id": "session_9",
+      "region_index": 0,
+      "pair_ids": [
+        "conv-44:session_9:pair000",
+        "conv-44:session_9:pair001",
+        "conv-44:session_9:pair002",
+        "conv-44:session_9:pair003",
+        "conv-44:session_9:pair004",
+        "conv-44:session_9:pair005",
+        "conv-44:session_9:pair006",
+        "conv-44:session_9:pair007"
+      ],
+      "timestamp_text": "1:51 pm on 26 June, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_9:cheap_topic:r001",
+      "region_version": "11ac98d9815ad941",
+      "region_hash": "11ac98d9815ad9418b889055230467b08b2c0dea82f1ebf99f6da0e8b5ca8c82",
+      "conversation_id": "conv-44",
+      "session_id": "session_9",
+      "region_index": 1,
+      "pair_ids": [
+        "conv-44:session_9:pair008",
+        "conv-44:session_9:pair009",
+        "conv-44:session_9:pair010",
+        "conv-44:session_9:pair011",
+        "conv-44:session_9:pair012"
+      ],
+      "timestamp_text": "1:51 pm on 26 June, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_10:cheap_topic:r000",
+      "region_version": "59ca3215a143c47b",
+      "region_hash": "59ca3215a143c47b2641d41acf98a9996a776acfd6c7ebc71c4b91c0d5e2497a",
+      "conversation_id": "conv-44",
+      "session_id": "session_10",
+      "region_index": 0,
+      "pair_ids": [
+        "conv-44:session_10:pair000",
+        "conv-44:session_10:pair001",
+        "conv-44:session_10:pair002"
+      ],
+      "timestamp_text": "8:32 pm on 3 July, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_10:cheap_topic:r001",
+      "region_version": "a45c337a6d49efcd",
+      "region_hash": "a45c337a6d49efcda47bd8774ec57e4c5414142d5a469bc2ae09fb80be15330b",
+      "conversation_id": "conv-44",
+      "session_id": "session_10",
+      "region_index": 1,
+      "pair_ids": [
+        "conv-44:session_10:pair003",
+        "conv-44:session_10:pair004"
+      ],
+      "timestamp_text": "8:32 pm on 3 July, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_10:cheap_topic:r002",
+      "region_version": "541802e4bcb3205e",
+      "region_hash": "541802e4bcb3205ecedfacafc05f6394fec6fe6b5089b5b3d918143166c195db",
+      "conversation_id": "conv-44",
+      "session_id": "session_10",
+      "region_index": 2,
+      "pair_ids": [
+        "conv-44:session_10:pair005"
+      ],
+      "timestamp_text": "8:32 pm on 3 July, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_10:cheap_topic:r003",
+      "region_version": "d85679646063d931",
+      "region_hash": "d85679646063d931d5874b073cb0c95b304028d20956e81181230b3d8e9eaad2",
+      "conversation_id": "conv-44",
+      "session_id": "session_10",
+      "region_index": 3,
+      "pair_ids": [
+        "conv-44:session_10:pair006",
+        "conv-44:session_10:pair007",
+        "conv-44:session_10:pair008",
+        "conv-44:session_10:pair009",
+        "conv-44:session_10:pair010",
+        "conv-44:session_10:pair011",
+        "conv-44:session_10:pair012"
+      ],
+      "timestamp_text": "8:32 pm on 3 July, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_10:cheap_topic:r004",
+      "region_version": "89679e9bf8f73aa4",
+      "region_hash": "89679e9bf8f73aa413839885a259224f4ba50f16563bec663e791159a63a0b98",
+      "conversation_id": "conv-44",
+      "session_id": "session_10",
+      "region_index": 4,
+      "pair_ids": [
+        "conv-44:session_10:pair013",
+        "conv-44:session_10:pair014"
+      ],
+      "timestamp_text": "8:32 pm on 3 July, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_11:cheap_topic:r000",
+      "region_version": "3783557d959842e5",
+      "region_hash": "3783557d959842e5a068a2f0dfd2b20fc3f043144de2edad1e53b95172fdf981",
+      "conversation_id": "conv-44",
+      "session_id": "session_11",
+      "region_index": 0,
+      "pair_ids": [
+        "conv-44:session_11:pair000"
+      ],
+      "timestamp_text": "9:48 am on 8 July, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_11:cheap_topic:r001",
+      "region_version": "822bdcbefd189dc5",
+      "region_hash": "822bdcbefd189dc54623b2f4ef99b90463ec89614cc5a20578fc447d3bc350e0",
+      "conversation_id": "conv-44",
+      "session_id": "session_11",
+      "region_index": 1,
+      "pair_ids": [
+        "conv-44:session_11:pair001",
+        "conv-44:session_11:pair002",
+        "conv-44:session_11:pair003",
+        "conv-44:session_11:pair004",
+        "conv-44:session_11:pair005",
+        "conv-44:session_11:pair006"
+      ],
+      "timestamp_text": "9:48 am on 8 July, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_11:cheap_topic:r002",
+      "region_version": "188d9b84d0849c60",
+      "region_hash": "188d9b84d0849c600f07901b5b100ec20dcc5fd38347d1ccc1db4f5633dffc5c",
+      "conversation_id": "conv-44",
+      "session_id": "session_11",
+      "region_index": 2,
+      "pair_ids": [
+        "conv-44:session_11:pair007",
+        "conv-44:session_11:pair008"
+      ],
+      "timestamp_text": "9:48 am on 8 July, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_11:cheap_topic:r003",
+      "region_version": "33b71e93693b0cd9",
+      "region_hash": "33b71e93693b0cd93fab47e71bd805b1638ab5b69b3468d48c52124c606dd867",
+      "conversation_id": "conv-44",
+      "session_id": "session_11",
+      "region_index": 3,
+      "pair_ids": [
+        "conv-44:session_11:pair009",
+        "conv-44:session_11:pair010",
+        "conv-44:session_11:pair011",
+        "conv-44:session_11:pair012",
+        "conv-44:session_11:pair013",
+        "conv-44:session_11:pair014"
+      ],
+      "timestamp_text": "9:48 am on 8 July, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_11:cheap_topic:r004",
+      "region_version": "f60111de5133303f",
+      "region_hash": "f60111de5133303fad4e7662137669308ba32d5a8ebec871e01291c12a6e446c",
+      "conversation_id": "conv-44",
+      "session_id": "session_11",
+      "region_index": 4,
+      "pair_ids": [
+        "conv-44:session_11:pair015",
+        "conv-44:session_11:pair016",
+        "conv-44:session_11:pair017",
+        "conv-44:session_11:pair018"
+      ],
+      "timestamp_text": "9:48 am on 8 July, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_12:cheap_topic:r000",
+      "region_version": "50b1436def056a75",
+      "region_hash": "50b1436def056a75f1f0983c771f90fbb35a3ccd297732ad2d1fe88d2696b5f8",
+      "conversation_id": "conv-44",
+      "session_id": "session_12",
+      "region_index": 0,
+      "pair_ids": [
+        "conv-44:session_12:pair000",
+        "conv-44:session_12:pair001",
+        "conv-44:session_12:pair002"
+      ],
+      "timestamp_text": "10:05 am on 11 July, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_12:cheap_topic:r001",
+      "region_version": "89a57f383f610f8a",
+      "region_hash": "89a57f383f610f8ad1cb4fc15aeb248015c4c4ae6ae9f389dc7fe93aa70a0972",
+      "conversation_id": "conv-44",
+      "session_id": "session_12",
+      "region_index": 1,
+      "pair_ids": [
+        "conv-44:session_12:pair003",
+        "conv-44:session_12:pair004",
+        "conv-44:session_12:pair005"
+      ],
+      "timestamp_text": "10:05 am on 11 July, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_12:cheap_topic:r002",
+      "region_version": "d467af9dbb3ac6bd",
+      "region_hash": "d467af9dbb3ac6bd7c59137e059a45498e4bb221b7a56b131fe1a0bafacd12ae",
+      "conversation_id": "conv-44",
+      "session_id": "session_12",
+      "region_index": 2,
+      "pair_ids": [
+        "conv-44:session_12:pair006",
+        "conv-44:session_12:pair007"
+      ],
+      "timestamp_text": "10:05 am on 11 July, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_12:cheap_topic:r003",
+      "region_version": "864d9801a0368ee8",
+      "region_hash": "864d9801a0368ee84407db3ff017a61fe9bfc63d6d699fced751b5ce354b13c2",
+      "conversation_id": "conv-44",
+      "session_id": "session_12",
+      "region_index": 3,
+      "pair_ids": [
+        "conv-44:session_12:pair008"
+      ],
+      "timestamp_text": "10:05 am on 11 July, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_13:cheap_topic:r000",
+      "region_version": "6a415fa32941e1a7",
+      "region_hash": "6a415fa32941e1a702c5cb7313716a77f0acaef2de1ec715c04c73386efdd944",
+      "conversation_id": "conv-44",
+      "session_id": "session_13",
+      "region_index": 0,
+      "pair_ids": [
+        "conv-44:session_13:pair000",
+        "conv-44:session_13:pair001"
+      ],
+      "timestamp_text": "3:52 pm on 27 July, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_13:cheap_topic:r001",
+      "region_version": "51ff05eb1bf1530e",
+      "region_hash": "51ff05eb1bf1530e3802a93a5c83c09815d54fd2bc93f9af701cc81f60931711",
+      "conversation_id": "conv-44",
+      "session_id": "session_13",
+      "region_index": 1,
+      "pair_ids": [
+        "conv-44:session_13:pair002",
+        "conv-44:session_13:pair003"
+      ],
+      "timestamp_text": "3:52 pm on 27 July, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_13:cheap_topic:r002",
+      "region_version": "6400e9c9618f80e8",
+      "region_hash": "6400e9c9618f80e81d182394209eedc70e53290f68bea84ebe4f909fc66ee9f7",
+      "conversation_id": "conv-44",
+      "session_id": "session_13",
+      "region_index": 2,
+      "pair_ids": [
+        "conv-44:session_13:pair004",
+        "conv-44:session_13:pair005",
+        "conv-44:session_13:pair006",
+        "conv-44:session_13:pair007"
+      ],
+      "timestamp_text": "3:52 pm on 27 July, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_14:cheap_topic:r000",
+      "region_version": "8c95e94d9856f9dc",
+      "region_hash": "8c95e94d9856f9dcd92a73f5b34cc5e6520d9c9a2ab8f00f93d3205b1ff5b4c1",
+      "conversation_id": "conv-44",
+      "session_id": "session_14",
+      "region_index": 0,
+      "pair_ids": [
+        "conv-44:session_14:pair000",
+        "conv-44:session_14:pair001",
+        "conv-44:session_14:pair002"
+      ],
+      "timestamp_text": "11:05 am on 4 August, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_14:cheap_topic:r001",
+      "region_version": "25da79211e21afc5",
+      "region_hash": "25da79211e21afc5c18ec7f0cd487d230d6d7d5cce7c4d96ffed645dc86a8634",
+      "conversation_id": "conv-44",
+      "session_id": "session_14",
+      "region_index": 1,
+      "pair_ids": [
+        "conv-44:session_14:pair003",
+        "conv-44:session_14:pair004",
+        "conv-44:session_14:pair005",
+        "conv-44:session_14:pair006"
+      ],
+      "timestamp_text": "11:05 am on 4 August, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_14:cheap_topic:r002",
+      "region_version": "e6b9e0c94c5f3ea7",
+      "region_hash": "e6b9e0c94c5f3ea7fd2dbf5d5bf2d126ed7f3b7a7f87a6f285fc9fd2c459f359",
+      "conversation_id": "conv-44",
+      "session_id": "session_14",
+      "region_index": 2,
+      "pair_ids": [
+        "conv-44:session_14:pair007",
+        "conv-44:session_14:pair008"
+      ],
+      "timestamp_text": "11:05 am on 4 August, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_14:cheap_topic:r003",
+      "region_version": "9698f2f4ff40559a",
+      "region_hash": "9698f2f4ff40559a36db4e6f8d62f05847fdca4d76d17979f3b4c06b8d3b4f17",
+      "conversation_id": "conv-44",
+      "session_id": "session_14",
+      "region_index": 3,
+      "pair_ids": [
+        "conv-44:session_14:pair009",
+        "conv-44:session_14:pair010",
+        "conv-44:session_14:pair011"
+      ],
+      "timestamp_text": "11:05 am on 4 August, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_14:cheap_topic:r004",
+      "region_version": "f0304f8a2089ab76",
+      "region_hash": "f0304f8a2089ab76055a61102cad782f4cb96a37cec88dfcefbab715f65773ac",
+      "conversation_id": "conv-44",
+      "session_id": "session_14",
+      "region_index": 4,
+      "pair_ids": [
+        "conv-44:session_14:pair012"
+      ],
+      "timestamp_text": "11:05 am on 4 August, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_14:cheap_topic:r005",
+      "region_version": "972618e63f0ff8e1",
+      "region_hash": "972618e63f0ff8e11d23739f5d6fbaa49477ac1bb8ba94f491197c81e43cd567",
+      "conversation_id": "conv-44",
+      "session_id": "session_14",
+      "region_index": 5,
+      "pair_ids": [
+        "conv-44:session_14:pair013"
+      ],
+      "timestamp_text": "11:05 am on 4 August, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_15:cheap_topic:r000",
+      "region_version": "1d90e2cbb66b9712",
+      "region_hash": "1d90e2cbb66b9712524fa89dca2717d9a68ee329f6fa3e082f372fa3609873c8",
+      "conversation_id": "conv-44",
+      "session_id": "session_15",
+      "region_index": 0,
+      "pair_ids": [
+        "conv-44:session_15:pair000",
+        "conv-44:session_15:pair001"
+      ],
+      "timestamp_text": "9:58 pm on 16 August, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_15:cheap_topic:r003",
+      "region_version": "6898cc7355f33d11",
+      "region_hash": "6898cc7355f33d117716264c1fb616fc7050936fd22f75432061bf1704a2a2b5",
+      "conversation_id": "conv-44",
+      "session_id": "session_15",
+      "region_index": 3,
+      "pair_ids": [
+        "conv-44:session_15:pair006",
+        "conv-44:session_15:pair007"
+      ],
+      "timestamp_text": "9:58 pm on 16 August, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_15:cheap_topic:r004",
+      "region_version": "a50ea35ffe4efec5",
+      "region_hash": "a50ea35ffe4efec53769a6c6b3bf82398d157c5a465b7c8cdde6fca67792da46",
+      "conversation_id": "conv-44",
+      "session_id": "session_15",
+      "region_index": 4,
+      "pair_ids": [
+        "conv-44:session_15:pair008",
+        "conv-44:session_15:pair009"
+      ],
+      "timestamp_text": "9:58 pm on 16 August, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_16:cheap_topic:r000",
+      "region_version": "3e1a7daf34fe0f5e",
+      "region_hash": "3e1a7daf34fe0f5ed6a10fe018160b47f9a8c4faa8c6b355cba765946aeee468",
+      "conversation_id": "conv-44",
+      "session_id": "session_16",
+      "region_index": 0,
+      "pair_ids": [
+        "conv-44:session_16:pair000",
+        "conv-44:session_16:pair001",
+        "conv-44:session_16:pair002",
+        "conv-44:session_16:pair003"
+      ],
+      "timestamp_text": "9:19 pm on 19 August, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_16:cheap_topic:r001",
+      "region_version": "83ea8918fbab3cb9",
+      "region_hash": "83ea8918fbab3cb9b39b4e911163fe585c646422aec04124d308a16b6b7e235b",
+      "conversation_id": "conv-44",
+      "session_id": "session_16",
+      "region_index": 1,
+      "pair_ids": [
+        "conv-44:session_16:pair004"
+      ],
+      "timestamp_text": "9:19 pm on 19 August, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_16:cheap_topic:r002",
+      "region_version": "bbead06b267e1d4a",
+      "region_hash": "bbead06b267e1d4a3df85ea008a1f41f28b13a4fca35cd96376530562fbdc266",
+      "conversation_id": "conv-44",
+      "session_id": "session_16",
+      "region_index": 2,
+      "pair_ids": [
+        "conv-44:session_16:pair005",
+        "conv-44:session_16:pair006",
+        "conv-44:session_16:pair007"
+      ],
+      "timestamp_text": "9:19 pm on 19 August, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_17:cheap_topic:r000",
+      "region_version": "071ed6769b8f88f6",
+      "region_hash": "071ed6769b8f88f66f5f64a431602e24ab9895737045c630f026372f3c9b47a2",
+      "conversation_id": "conv-44",
+      "session_id": "session_17",
+      "region_index": 0,
+      "pair_ids": [
+        "conv-44:session_17:pair000"
+      ],
+      "timestamp_text": "12:24 am on 24 August, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_17:cheap_topic:r001",
+      "region_version": "01a8893b2727a59b",
+      "region_hash": "01a8893b2727a59b7a5cfe6d10b4d082bdc8416f48506c3c61c261bcad0e24b2",
+      "conversation_id": "conv-44",
+      "session_id": "session_17",
+      "region_index": 1,
+      "pair_ids": [
+        "conv-44:session_17:pair001",
+        "conv-44:session_17:pair002",
+        "conv-44:session_17:pair003",
+        "conv-44:session_17:pair004",
+        "conv-44:session_17:pair005"
+      ],
+      "timestamp_text": "12:24 am on 24 August, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_17:cheap_topic:r003",
+      "region_version": "70522c8f7fac6e17",
+      "region_hash": "70522c8f7fac6e17808aef0fb65ad40f23cea0825068808c795c67c950474240",
+      "conversation_id": "conv-44",
+      "session_id": "session_17",
+      "region_index": 3,
+      "pair_ids": [
+        "conv-44:session_17:pair008",
+        "conv-44:session_17:pair009",
+        "conv-44:session_17:pair010"
+      ],
+      "timestamp_text": "12:24 am on 24 August, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_18:cheap_topic:r000",
+      "region_version": "6bde4482b04aa998",
+      "region_hash": "6bde4482b04aa998b14545f186e544f50f49509df3987e6cd23c0fa4be04692d",
+      "conversation_id": "conv-44",
+      "session_id": "session_18",
+      "region_index": 0,
+      "pair_ids": [
+        "conv-44:session_18:pair000",
+        "conv-44:session_18:pair001",
+        "conv-44:session_18:pair002"
+      ],
+      "timestamp_text": "7:49 pm on 6 September, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_18:cheap_topic:r001",
+      "region_version": "d74ea5d6ef181d65",
+      "region_hash": "d74ea5d6ef181d6536f3c62e5097cd143e1eead1da71a6b0f11f7e4ac8ce0d33",
+      "conversation_id": "conv-44",
+      "session_id": "session_18",
+      "region_index": 1,
+      "pair_ids": [
+        "conv-44:session_18:pair003",
+        "conv-44:session_18:pair004",
+        "conv-44:session_18:pair005",
+        "conv-44:session_18:pair006"
+      ],
+      "timestamp_text": "7:49 pm on 6 September, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_18:cheap_topic:r002",
+      "region_version": "245191c184a9aa4b",
+      "region_hash": "245191c184a9aa4b1cd344cd8069539485a4ffddb3d0d47091cb5a8f798a3097",
+      "conversation_id": "conv-44",
+      "session_id": "session_18",
+      "region_index": 2,
+      "pair_ids": [
+        "conv-44:session_18:pair007",
+        "conv-44:session_18:pair008",
+        "conv-44:session_18:pair009",
+        "conv-44:session_18:pair010"
+      ],
+      "timestamp_text": "7:49 pm on 6 September, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_19:cheap_topic:r000",
+      "region_version": "e4e4c0529e96f6ba",
+      "region_hash": "e4e4c0529e96f6ba22c10bc94f9a68f8e6fd4e30a98f43f68b46a97e2c1e4d23",
+      "conversation_id": "conv-44",
+      "session_id": "session_19",
+      "region_index": 0,
+      "pair_ids": [
+        "conv-44:session_19:pair000",
+        "conv-44:session_19:pair001",
+        "conv-44:session_19:pair002",
+        "conv-44:session_19:pair003",
+        "conv-44:session_19:pair004"
+      ],
+      "timestamp_text": "5:53 pm on 24 September, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_19:cheap_topic:r002",
+      "region_version": "9549ceff8e9f27ad",
+      "region_hash": "9549ceff8e9f27adf96fe49e58bc13a83cbb3664d005ce274464729864342d7c",
+      "conversation_id": "conv-44",
+      "session_id": "session_19",
+      "region_index": 2,
+      "pair_ids": [
+        "conv-44:session_19:pair006"
+      ],
+      "timestamp_text": "5:53 pm on 24 September, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_19:cheap_topic:r003",
+      "region_version": "f78cec6be470b47d",
+      "region_hash": "f78cec6be470b47d7ec92a766712e159474dc5d4bdcba25105f181cd41abe0af",
+      "conversation_id": "conv-44",
+      "session_id": "session_19",
+      "region_index": 3,
+      "pair_ids": [
+        "conv-44:session_19:pair007",
+        "conv-44:session_19:pair008"
+      ],
+      "timestamp_text": "5:53 pm on 24 September, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_19:cheap_topic:r004",
+      "region_version": "2a571fb550885622",
+      "region_hash": "2a571fb55088562253003cdd193e59cabff3ee35590c2ab3901cff0ffaa554ae",
+      "conversation_id": "conv-44",
+      "session_id": "session_19",
+      "region_index": 4,
+      "pair_ids": [
+        "conv-44:session_19:pair009"
+      ],
+      "timestamp_text": "5:53 pm on 24 September, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_19:cheap_topic:r005",
+      "region_version": "06e728894b3670d2",
+      "region_hash": "06e728894b3670d25c578ed9f62daa2095ccb12a92265ac7a4332a64b3003378",
+      "conversation_id": "conv-44",
+      "session_id": "session_19",
+      "region_index": 5,
+      "pair_ids": [
+        "conv-44:session_19:pair010",
+        "conv-44:session_19:pair011",
+        "conv-44:session_19:pair012",
+        "conv-44:session_19:pair013",
+        "conv-44:session_19:pair014"
+      ],
+      "timestamp_text": "5:53 pm on 24 September, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_20:cheap_topic:r000",
+      "region_version": "2f97f4be123729e1",
+      "region_hash": "2f97f4be123729e1d784f77983531a0fc8843926aee6b7f698b296e43ee87283",
+      "conversation_id": "conv-44",
+      "session_id": "session_20",
+      "region_index": 0,
+      "pair_ids": [
+        "conv-44:session_20:pair000",
+        "conv-44:session_20:pair001"
+      ],
+      "timestamp_text": "7:09 pm on 1 October, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_20:cheap_topic:r001",
+      "region_version": "533c818259595572",
+      "region_hash": "533c818259595572ad8cbccc96b2bb55d4bf9d360917cade561b8556fe3eab8f",
+      "conversation_id": "conv-44",
+      "session_id": "session_20",
+      "region_index": 1,
+      "pair_ids": [
+        "conv-44:session_20:pair002",
+        "conv-44:session_20:pair003"
+      ],
+      "timestamp_text": "7:09 pm on 1 October, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_20:cheap_topic:r002",
+      "region_version": "8f86c742dbe2b503",
+      "region_hash": "8f86c742dbe2b503e16a725fba7ab34ac08146f22e73490dc0554514d6d5fb9f",
+      "conversation_id": "conv-44",
+      "session_id": "session_20",
+      "region_index": 2,
+      "pair_ids": [
+        "conv-44:session_20:pair004",
+        "conv-44:session_20:pair005",
+        "conv-44:session_20:pair006",
+        "conv-44:session_20:pair007",
+        "conv-44:session_20:pair008",
+        "conv-44:session_20:pair009"
+      ],
+      "timestamp_text": "7:09 pm on 1 October, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_20:cheap_topic:r004",
+      "region_version": "08edbe35a6568af8",
+      "region_hash": "08edbe35a6568af849e1a7a141a9f28397c9a9c8d57c8447ec09e6151562fa08",
+      "conversation_id": "conv-44",
+      "session_id": "session_20",
+      "region_index": 4,
+      "pair_ids": [
+        "conv-44:session_20:pair011",
+        "conv-44:session_20:pair012",
+        "conv-44:session_20:pair013"
+      ],
+      "timestamp_text": "7:09 pm on 1 October, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_20:cheap_topic:r005",
+      "region_version": "a6ec7722f17d720d",
+      "region_hash": "a6ec7722f17d720db78e1bbe6c350cd99ff2e0697bf388789d5c57638d9fa4d2",
+      "conversation_id": "conv-44",
+      "session_id": "session_20",
+      "region_index": 5,
+      "pair_ids": [
+        "conv-44:session_20:pair014",
+        "conv-44:session_20:pair015"
+      ],
+      "timestamp_text": "7:09 pm on 1 October, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_20:cheap_topic:r006",
+      "region_version": "dc60e300a5c4d11d",
+      "region_hash": "dc60e300a5c4d11d0b7aa3e9d15d16aa14350bc2200b2092cd0862da436cb829",
+      "conversation_id": "conv-44",
+      "session_id": "session_20",
+      "region_index": 6,
+      "pair_ids": [
+        "conv-44:session_20:pair016",
+        "conv-44:session_20:pair017",
+        "conv-44:session_20:pair018",
+        "conv-44:session_20:pair019"
+      ],
+      "timestamp_text": "7:09 pm on 1 October, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_21:cheap_topic:r000",
+      "region_version": "c9790f0836778964",
+      "region_hash": "c9790f08367789646124e7b1c8522ddde7f49ed1ac85a4c06f370416f282bf8d",
+      "conversation_id": "conv-44",
+      "session_id": "session_21",
+      "region_index": 0,
+      "pair_ids": [
+        "conv-44:session_21:pair000",
+        "conv-44:session_21:pair001",
+        "conv-44:session_21:pair002",
+        "conv-44:session_21:pair003"
+      ],
+      "timestamp_text": "4:18 pm on 4 October, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_21:cheap_topic:r001",
+      "region_version": "e8b048b2e7e37833",
+      "region_hash": "e8b048b2e7e37833e584f210dc6c6ddcd20b98cd65108cdd89ba7f3a166abba2",
+      "conversation_id": "conv-44",
+      "session_id": "session_21",
+      "region_index": 1,
+      "pair_ids": [
+        "conv-44:session_21:pair004",
+        "conv-44:session_21:pair005",
+        "conv-44:session_21:pair006",
+        "conv-44:session_21:pair007",
+        "conv-44:session_21:pair008"
+      ],
+      "timestamp_text": "4:18 pm on 4 October, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_22:cheap_topic:r000",
+      "region_version": "bb3022e087e547b9",
+      "region_hash": "bb3022e087e547b928decc31f4be2fddaecaf73ac22da9cf4ae2a621acf5c771",
+      "conversation_id": "conv-44",
+      "session_id": "session_22",
+      "region_index": 0,
+      "pair_ids": [
+        "conv-44:session_22:pair000",
+        "conv-44:session_22:pair001"
+      ],
+      "timestamp_text": "9:41 pm on 6 October, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_22:cheap_topic:r001",
+      "region_version": "660c23c825e2cf09",
+      "region_hash": "660c23c825e2cf09da08326b2d5fb64e2a1d9334724d5446db5c3ccb99104fed",
+      "conversation_id": "conv-44",
+      "session_id": "session_22",
+      "region_index": 1,
+      "pair_ids": [
+        "conv-44:session_22:pair002",
+        "conv-44:session_22:pair003",
+        "conv-44:session_22:pair004"
+      ],
+      "timestamp_text": "9:41 pm on 6 October, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_22:cheap_topic:r002",
+      "region_version": "2747bd5caa603377",
+      "region_hash": "2747bd5caa6033770f8f5454b7ad2c2f5aa7efc8e199b8abaf979092a2eed5e7",
+      "conversation_id": "conv-44",
+      "session_id": "session_22",
+      "region_index": 2,
+      "pair_ids": [
+        "conv-44:session_22:pair005",
+        "conv-44:session_22:pair006"
+      ],
+      "timestamp_text": "9:41 pm on 6 October, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_23:cheap_topic:r000",
+      "region_version": "fc47be39f2c9a7e9",
+      "region_hash": "fc47be39f2c9a7e90fe31d4eb09730b9432193344b4fd07cb4364a96e6900fc2",
+      "conversation_id": "conv-44",
+      "session_id": "session_23",
+      "region_index": 0,
+      "pair_ids": [
+        "conv-44:session_23:pair000",
+        "conv-44:session_23:pair001"
+      ],
+      "timestamp_text": "4:22 pm on 13 October, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_23:cheap_topic:r001",
+      "region_version": "06cfe0de510bb73c",
+      "region_hash": "06cfe0de510bb73c467113898c54a2fb91f607839238e674dbebe79b01050e58",
+      "conversation_id": "conv-44",
+      "session_id": "session_23",
+      "region_index": 1,
+      "pair_ids": [
+        "conv-44:session_23:pair002",
+        "conv-44:session_23:pair003",
+        "conv-44:session_23:pair004",
+        "conv-44:session_23:pair005"
+      ],
+      "timestamp_text": "4:22 pm on 13 October, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_23:cheap_topic:r002",
+      "region_version": "46125fba470a7411",
+      "region_hash": "46125fba470a7411f51a9a245238725159082f9adbfb85ca9046a4a7bf7de831",
+      "conversation_id": "conv-44",
+      "session_id": "session_23",
+      "region_index": 2,
+      "pair_ids": [
+        "conv-44:session_23:pair006"
+      ],
+      "timestamp_text": "4:22 pm on 13 October, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_23:cheap_topic:r003",
+      "region_version": "58402af0bbf9cac3",
+      "region_hash": "58402af0bbf9cac36d2288db7167892bbbadfa6ab501680808159098db6cd3e5",
+      "conversation_id": "conv-44",
+      "session_id": "session_23",
+      "region_index": 3,
+      "pair_ids": [
+        "conv-44:session_23:pair007",
+        "conv-44:session_23:pair008"
+      ],
+      "timestamp_text": "4:22 pm on 13 October, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_23:cheap_topic:r004",
+      "region_version": "8af813ca7a5b30e2",
+      "region_hash": "8af813ca7a5b30e2baaa45a01301c9226249908fead845007042a901122843f3",
+      "conversation_id": "conv-44",
+      "session_id": "session_23",
+      "region_index": 4,
+      "pair_ids": [
+        "conv-44:session_23:pair009"
+      ],
+      "timestamp_text": "4:22 pm on 13 October, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_23:cheap_topic:r005",
+      "region_version": "12a01d8ad330c3f0",
+      "region_hash": "12a01d8ad330c3f007af667bb39a64123f58df2345988aa6b8cc47fdfffb1544",
+      "conversation_id": "conv-44",
+      "session_id": "session_23",
+      "region_index": 5,
+      "pair_ids": [
+        "conv-44:session_23:pair010",
+        "conv-44:session_23:pair011",
+        "conv-44:session_23:pair012",
+        "conv-44:session_23:pair013"
+      ],
+      "timestamp_text": "4:22 pm on 13 October, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_24:cheap_topic:r000",
+      "region_version": "16f360421f07452a",
+      "region_hash": "16f360421f07452a7560604282946925d39dabcc3bb65482344c245e591bc2fc",
+      "conversation_id": "conv-44",
+      "session_id": "session_24",
+      "region_index": 0,
+      "pair_ids": [
+        "conv-44:session_24:pair000",
+        "conv-44:session_24:pair001"
+      ],
+      "timestamp_text": "6:12 pm on 19 October, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_24:cheap_topic:r001",
+      "region_version": "6edaba524cc250e7",
+      "region_hash": "6edaba524cc250e7030caf3d3120e7f3f7accca5641d8387d92338b21eacb9a7",
+      "conversation_id": "conv-44",
+      "session_id": "session_24",
+      "region_index": 1,
+      "pair_ids": [
+        "conv-44:session_24:pair002",
+        "conv-44:session_24:pair003",
+        "conv-44:session_24:pair004",
+        "conv-44:session_24:pair005"
+      ],
+      "timestamp_text": "6:12 pm on 19 October, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_24:cheap_topic:r002",
+      "region_version": "068ec62b9f2f3337",
+      "region_hash": "068ec62b9f2f33378bd1eaeb9f1414897ca622942a9a02a6c9d0425f42887a3c",
+      "conversation_id": "conv-44",
+      "session_id": "session_24",
+      "region_index": 2,
+      "pair_ids": [
+        "conv-44:session_24:pair006"
+      ],
+      "timestamp_text": "6:12 pm on 19 October, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_24:cheap_topic:r003",
+      "region_version": "c54d21ba81927bca",
+      "region_hash": "c54d21ba81927bca9dda2fe725481042d3b84df773e1ac9afe6598678c50e5ba",
+      "conversation_id": "conv-44",
+      "session_id": "session_24",
+      "region_index": 3,
+      "pair_ids": [
+        "conv-44:session_24:pair007",
+        "conv-44:session_24:pair008",
+        "conv-44:session_24:pair009",
+        "conv-44:session_24:pair010"
+      ],
+      "timestamp_text": "6:12 pm on 19 October, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_25:cheap_topic:r000",
+      "region_version": "61c8553ba449ada4",
+      "region_hash": "61c8553ba449ada43135e8b4bc4a395b82ed20ad83052dd730dfa5b1a10287af",
+      "conversation_id": "conv-44",
+      "session_id": "session_25",
+      "region_index": 0,
+      "pair_ids": [
+        "conv-44:session_25:pair000",
+        "conv-44:session_25:pair001",
+        "conv-44:session_25:pair002"
+      ],
+      "timestamp_text": "10:14 am on 24 October, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_25:cheap_topic:r001",
+      "region_version": "c81f28d523d9ed2e",
+      "region_hash": "c81f28d523d9ed2e26bfe86d8489b737d0c9373a3d2347a7f6484242033c282e",
+      "conversation_id": "conv-44",
+      "session_id": "session_25",
+      "region_index": 1,
+      "pair_ids": [
+        "conv-44:session_25:pair003",
+        "conv-44:session_25:pair004",
+        "conv-44:session_25:pair005",
+        "conv-44:session_25:pair006"
+      ],
+      "timestamp_text": "10:14 am on 24 October, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_26:cheap_topic:r000",
+      "region_version": "b4e77582bbd7774b",
+      "region_hash": "b4e77582bbd7774bbafe15c3cfe81b06fa3a6b745cb5f4160f920855c4eeb6f0",
+      "conversation_id": "conv-44",
+      "session_id": "session_26",
+      "region_index": 0,
+      "pair_ids": [
+        "conv-44:session_26:pair000",
+        "conv-44:session_26:pair001",
+        "conv-44:session_26:pair002",
+        "conv-44:session_26:pair003"
+      ],
+      "timestamp_text": "2:36 pm on 28 October, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_26:cheap_topic:r003",
+      "region_version": "5ac5db4ebea9db0b",
+      "region_hash": "5ac5db4ebea9db0bfb8e5521b191013a154407f743621a0f043743a575405122",
+      "conversation_id": "conv-44",
+      "session_id": "session_26",
+      "region_index": 3,
+      "pair_ids": [
+        "conv-44:session_26:pair006"
+      ],
+      "timestamp_text": "2:36 pm on 28 October, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_26:cheap_topic:r005",
+      "region_version": "ba4c123b197439ff",
+      "region_hash": "ba4c123b197439ff9d9b4e71880707d902812392d329f14d906a59902090ac98",
+      "conversation_id": "conv-44",
+      "session_id": "session_26",
+      "region_index": 5,
+      "pair_ids": [
+        "conv-44:session_26:pair008",
+        "conv-44:session_26:pair009",
+        "conv-44:session_26:pair010",
+        "conv-44:session_26:pair011",
+        "conv-44:session_26:pair012",
+        "conv-44:session_26:pair013",
+        "conv-44:session_26:pair014",
+        "conv-44:session_26:pair015"
+      ],
+      "timestamp_text": "2:36 pm on 28 October, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_26:cheap_topic:r007",
+      "region_version": "61b4214596f650c0",
+      "region_hash": "61b4214596f650c0657ee0344696da4a3a2bd8d8fa6ff459abddbef3ec94c6a7",
+      "conversation_id": "conv-44",
+      "session_id": "session_26",
+      "region_index": 7,
+      "pair_ids": [
+        "conv-44:session_26:pair017",
+        "conv-44:session_26:pair018",
+        "conv-44:session_26:pair019",
+        "conv-44:session_26:pair020",
+        "conv-44:session_26:pair021"
+      ],
+      "timestamp_text": "2:36 pm on 28 October, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_26:cheap_topic:r008",
+      "region_version": "3226789df47643fb",
+      "region_hash": "3226789df47643fbb51d19e4be0907377659908d7e425cef613ef1fdc14b19d3",
+      "conversation_id": "conv-44",
+      "session_id": "session_26",
+      "region_index": 8,
+      "pair_ids": [
+        "conv-44:session_26:pair022",
+        "conv-44:session_26:pair023"
+      ],
+      "timestamp_text": "2:36 pm on 28 October, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_27:cheap_topic:r000",
+      "region_version": "505cf3aaa521dd71",
+      "region_hash": "505cf3aaa521dd7102d33a299baf89ab958def6d1d33b5985cc87786d8643b0e",
+      "conversation_id": "conv-44",
+      "session_id": "session_27",
+      "region_index": 0,
+      "pair_ids": [
+        "conv-44:session_27:pair000",
+        "conv-44:session_27:pair001",
+        "conv-44:session_27:pair002",
+        "conv-44:session_27:pair003",
+        "conv-44:session_27:pair004",
+        "conv-44:session_27:pair005",
+        "conv-44:session_27:pair006",
+        "conv-44:session_27:pair007"
+      ],
+      "timestamp_text": "7:59 pm on 4 November, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_28:cheap_topic:r000",
+      "region_version": "3e22676aa3131eec",
+      "region_hash": "3e22676aa3131eeca9a7fbb2412be4d28782ca0bdf516b04404d749b70240082",
+      "conversation_id": "conv-44",
+      "session_id": "session_28",
+      "region_index": 0,
+      "pair_ids": [
+        "conv-44:session_28:pair000",
+        "conv-44:session_28:pair001",
+        "conv-44:session_28:pair002"
+      ],
+      "timestamp_text": "9:02 am on 22 November, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    },
+    {
+      "region_id": "conv-44:session_28:cheap_topic:r001",
+      "region_version": "f259b2349dc6548d",
+      "region_hash": "f259b2349dc6548d9e798b95cf3f2a5c230665e46cdcb114235c24f3df6af6f1",
+      "conversation_id": "conv-44",
+      "session_id": "session_28",
+      "region_index": 1,
+      "pair_ids": [
+        "conv-44:session_28:pair003",
+        "conv-44:session_28:pair004",
+        "conv-44:session_28:pair005",
+        "conv-44:session_28:pair006",
+        "conv-44:session_28:pair007",
+        "conv-44:session_28:pair008"
+      ],
+      "timestamp_text": "9:02 am on 22 November, 2023",
+      "builder_name": "cheap_topic",
+      "builder_config": {
+        "topic_threshold": 0.42,
+        "max_pairs": 8,
+        "max_tokens": 768
+      }
+    }
+  ]
+}

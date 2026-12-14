@@ -1,0 +1,22 @@
+{
+  "method": "async",
+  "categories": ["1", "2", "3", "4"],
+  "region_builder": {
+    "name": "zero-LLM contiguous topic",
+    "topic_threshold": 0.42,
+    "max_pairs": 8,
+    "max_tokens": 768
+  },
+  "trigger_top_k": 8,
+  "compiled_top_k": 8,
+  "raw_top_k": 4,
+  "compiler": "async source-wise",
+  "compiler_max_tokens": 2048,
+  "answer_max_tokens": 128,
+  "answer_style": "chain_short",
+  "compiler_sees_query": false,
+  "new_view_visibility": "future queries only",
+  "compiler_workers_for_accuracy": 1,
+  "shared_prefix": "all co-triggered new raw regions",
+  "one_completion_per_target_region": true
+}

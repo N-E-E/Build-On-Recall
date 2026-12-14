@@ -1,0 +1,1 @@
+"""MemoryAgentBench LongMemEval-s* adapter."""

@@ -1,0 +1,10 @@
+{
+  "method": "async",
+  "raw_trigger_top_k": 8,
+  "compiled_top_k": 4,
+  "raw_grounding_top_k": 2,
+  "compiler_max_tokens": 1024,
+  "answer_max_tokens": 128,
+  "new_view_visibility": "future_queries_only",
+  "compiler_query_visibility": false
+}

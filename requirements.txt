@@ -1,0 +1,9 @@
+httpx
+numpy
+openai
+pyarrow
+python-dotenv
+sentence-transformers
+torch
+tqdm
+transformers

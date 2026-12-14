@@ -1,0 +1,21 @@
+{
+  "method": "async",
+  "protocol": "LifeBench our.json, all 10 users and 2,003 questions",
+  "region_builder": {
+    "name": "zero-LLM date-bounded contiguous semantic",
+    "min_tokens": 400,
+    "max_tokens": 700,
+    "boundary_quantile": 0.2
+  },
+  "trigger_top_k": 8,
+  "compiled_top_k": 8,
+  "raw_top_k": 4,
+  "compiled_retrieval_unit": "one regional event memory",
+  "compiler_max_tokens": 512,
+  "answer_max_tokens": 256,
+  "compiler_sees_query": false,
+  "new_view_visibility": "future queries only",
+  "compiler_workers_for_accuracy": 1,
+  "shared_prefix": "all co-triggered new raw regions in chronological order",
+  "one_completion_per_target_region": true
+}
