@@ -12,7 +12,10 @@
 </p>
 
 <p align="center">
-  <img src="assets/intro_overview.png" width="680" alt="Comparison of Build on Recall and agent-memory baselines in accuracy, construction cost, and user-visible latency." />
+  <img src="assets/intro_overview.png" width="560" alt="Comparison of Build on Recall and agent-memory baselines in accuracy, construction cost, and user-visible latency." />
+</p>
+<p align="center">
+  <em>Accuracy, construction cost, and response latency on LoCoMo.</em>
 </p>
 
 ## Setup
