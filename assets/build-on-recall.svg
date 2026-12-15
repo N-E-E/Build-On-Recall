@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-labelledby="title desc">
+  <title id="title">Build on Recall</title>
+  <desc id="desc">A query activates selected regions within a grid of memory.</desc>
+  <rect x="4" y="4" width="88" height="88" rx="22" fill="#0f172a"/>
+  <g fill="#334155">
+    <rect x="17" y="17" width="16" height="16" rx="4"/>
+    <rect x="40" y="17" width="16" height="16" rx="4"/>
+    <rect x="63" y="17" width="16" height="16" rx="4"/>
+    <rect x="17" y="40" width="16" height="16" rx="4"/>
+    <rect x="17" y="63" width="16" height="16" rx="4"/>
+    <rect x="40" y="63" width="16" height="16" rx="4"/>
+    <rect x="63" y="63" width="16" height="16" rx="4"/>
+  </g>
+  <path d="M48 25v23h23" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+  <rect x="40" y="40" width="16" height="16" rx="4" fill="#38bdf8"/>
+  <rect x="63" y="40" width="16" height="16" rx="4" fill="#fbbf24"/>
+  <circle cx="48" cy="25" r="4" fill="#bae6fd"/>
+  <path d="m46 46 7 2-5 5z" fill="#0f172a"/>
+</svg>

@@ -1,13 +1,15 @@
-# Build on Recall
+<h1 align="center">
+  <img src="assets/build-on-recall.svg" width="48" height="48" alt="Build on Recall icon" align="absmiddle" />
+  Build on Recall
+</h1>
 
-Code for **Build on Recall: Query-reusable Just-in-Time Construction for On-Device Agent Memory**.
+<p align="center">
+  <strong>Co-optimizing Memory and Inference for Personal Agents</strong>
+</p>
 
-Build on Recall stores raw history without LLM-based construction and organizes it into bounded regions. Queries activate relevant regions for query-independent memory construction, and the resulting memories are retained for reuse by later queries. Answering combines constructed memory with raw evidence.
-
-## Execution modes
-
-- `sync`: newly activated regions are compiled before answer generation, and their constructed memories are available to the current query.
-- `async`: the current query is answered first using newly activated raw regions and previously constructed memories. Construction then runs after the answer, and the new memories become available to subsequent queries.
+<p align="center">
+  Code for <a href="https://arxiv.org/abs/2612.21580">Build on Recall: Query-reusable Just-in-Time Construction for On-Device Agent Memory</a>.
+</p>
 
 ## Setup
 
@@ -45,6 +47,11 @@ Once the server is running, check the experiment environment and connection:
 bash scripts/check_environment.sh --require-models
 bash scripts/check_environment.sh --require-models --check-vllm
 ```
+
+## Execution modes
+
+- `sync`: newly activated regions are compiled before answer generation, and their constructed memories are available to the current query.
+- `async`: the current query is answered first using newly activated raw regions and previously constructed memories. Construction then runs after the answer, and the new memories become available to subsequent queries.
 
 ## Experiment configurations
 
@@ -88,3 +95,17 @@ The four non-LoCoMo entry points prepare their derived inputs automatically. The
 ## Prefix-cache measurement
 
 Prefix caching must be enabled on the vLLM server. Token accounting should be measured while the server is otherwise idle so that cache metrics can be attributed to the evaluated run.
+
+## Citation
+
+```bibtex
+@misc{yu2026buildrecallqueryreusablejustintime,
+    title={Build on Recall: Query-reusable Just-in-Time Construction for On-Device Agent Memory},
+    author={Kuai Yu and Shengwen Liang},
+    year={2026},
+    eprint={2612.21580},
+    archivePrefix={arXiv},
+    primaryClass={cs.AI},
+    url={https://arxiv.org/abs/2612.21580},
+}
+```
