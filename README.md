@@ -11,6 +11,10 @@
   Code for <a href="https://arxiv.org/abs/2612.21580">Build on Recall: Query-reusable Just-in-Time Construction for On-Device Agent Memory</a>.
 </p>
 
+<p align="center">
+  <img src="assets/intro_overview.png" width="680" alt="Comparison of Build on Recall and agent-memory baselines in accuracy, construction cost, and user-visible latency." />
+</p>
+
 ## Setup
 
 ```bash
